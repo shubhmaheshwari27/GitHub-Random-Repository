@@ -1,18 +1,14 @@
 # 🚀 GitHub Random Repository Finder
 
+🔗 **Live Demo:** https://git-hub-random-repository-taupe.vercel.app/
+
+📂 **GitHub Repository:** https://github.com/shubhmaheshwari27/GitHub-Random-Repository
+
+# 🚀 GitHub Random Repository Finder
+
 A React application that helps developers discover a **random public GitHub repository** based on a selected programming language.
 
 Built with **React**, **Axios**, and the **GitHub REST API**, this project follows a clean, layered architecture by separating API communication, business logic, and UI components.
-
----
-
-## 🌐 Live Demo
-
-**Application:**
-https://git-hub-random-repository-taupe.vercel.app/
-
-**GitHub Repository:**
-https://github.com/shubhmaheshwari27/GitHub-Random-Repository
 
 ---
 
