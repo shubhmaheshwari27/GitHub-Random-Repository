@@ -1,8 +1,17 @@
 # 🚀 GitHub Random Repository Finder
 
-🔗 **Live Demo:** https://git-hub-random-repository-taupe.vercel.app/
+This project is a solution to the **GitHub Random Repository** challenge from roadmap.sh.
 
-📂 **GitHub Repository:** https://github.com/shubhmaheshwari27/GitHub-Random-Repository
+**Project URL:**  
+https://roadmap.sh/projects/github-random-repo
+
+**Live Demo:**  
+https://git-hub-random-repository-taupe.vercel.app/
+
+**GitHub Repository:**  
+https://github.com/shubhmaheshwari27/GitHub-Random-Repository
+
+---
 
 # 🚀 GitHub Random Repository Finder
 
